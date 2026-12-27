@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- livro aberto dourado/branco -->
+    <path android:fillColor="#D9B45B"
+        android:pathData="M54,34 C47,29 38,27 29,29 L29,74 C38,72 47,74 54,79 C61,74 70,72 79,74 L79,29 C70,27 61,29 54,34 Z" />
+    <path android:fillColor="#10251F"
+        android:pathData="M54,39 C48,35 41,33 34,34.5 L34,68.5 C41,67 48,69 54,73 C60,69 67,67 74,68.5 L74,34.5 C67,33 60,35 54,39 Z" />
+    <path android:strokeColor="#FFFFFF" android:strokeWidth="3"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M54,39 L54,73" />
+    <path android:strokeColor="#D9B45B" android:strokeWidth="3"
+        android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M39,43 L49,45 M39,51 L49,53 M39,59 L49,61 M59,45 L69,43 M59,53 L69,51 M59,61 L69,59" />
+    <!-- estrela/check dourado -->
+    <path android:strokeColor="#D9B45B" android:strokeWidth="4"
+        android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M45,24 L52,31 L65,17" />
+</vector>

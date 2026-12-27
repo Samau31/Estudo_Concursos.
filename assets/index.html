@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estudo para Concursos Públicos</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side" id="side">
+    <div class="logo">ESTUDO <span>CONCURSOS</span></div>
+    <div class="side-sub">Concursos públicos • versão Android offline</div>
+    <nav class="nav" id="nav"></nav>
+    <div class="side-note">Dados salvos neste aparelho.<br>Provas e gabaritos oficiais abrem no navegador.</div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="main">
+    <header class="top">
+      <button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button>
+      <h1 id="pageTitle">Painel</h1>
+      <button class="iconbtn" id="searchBtn" aria-label="Busca global">⌕</button>
+      <button class="iconbtn" id="themeBtn" aria-label="Tema claro/escuro">◐</button>
+    </header>
+    <main class="content" id="content"></main>
+  </div>
+</div>
+<div id="modal"></div>
+<div id="toast"></div>
+<script src="seed.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

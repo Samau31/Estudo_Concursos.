@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_dark">#10251F</color>
+    <color name="brand_gold">#D9B45B</color>
+    <string name="widget_desc">Meta do dia, revisões e próximo prazo</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#10251F"
+    android:orientation="vertical"
+    android:padding="14dp">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ESTUDO CONCURSOS"
+        android:textColor="#D9B45B"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/widget_meta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="Meta de hoje"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+    <TextView
+        android:id="@+id/widget_revisoes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#D5DFD8"
+        android:textSize="13sp" />
+    <TextView
+        android:id="@+id/widget_prazo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#D5DFD8"
+        android:textSize="13sp" />
+</LinearLayout>

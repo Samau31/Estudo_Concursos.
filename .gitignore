@@ -1,0 +1,18 @@
+# Assinatura Android — nunca enviar ao GitHub
+*.keystore
+keystore.properties
+
+# Saídas de compilação
+build/
+build-play/
+*.apk
+*.aab
+*.apks
+
+# Ferramentas locais
+toolchain/
+
+# Sistema e editores
+.DS_Store
+.idea/
+.vscode/
